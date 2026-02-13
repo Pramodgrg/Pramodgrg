@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I'm Pramod, a Software Engineer based in Nepal.
+
+I mostly work on frontend stuff - React, TypeScript, Tailwind and Flutter.
 <!--
 **Pramodgrg/Pramodgrg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
