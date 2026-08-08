@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Pramod, a Software Engineer based in Nepal.
+I'm Pramod, a Software Engineer.
 
 I mostly work on frontend stuff - React, TypeScript, Tailwind and Flutter.
 <!--
