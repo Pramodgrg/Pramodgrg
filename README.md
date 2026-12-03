@@ -9,7 +9,9 @@ Software Engineering graduate currently pursuing a **Master of Software Engineer
 
 I enjoy developing web and mobile applications, solving technical problems, and exploring modern software engineering practices. My interests include full-stack development, application architecture, and AI-assisted development.
 
-[🌐 Portfolio](https://pramodgrg.com.np/) · [💼 LinkedIn](https://www.linkedin.com/in/pramod-gurung-974b5a2aa/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-pramodgrg.com.np-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://pramodgrg.com.np/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pramod-gurung-974b5a2aa/)
 
 ---
 
