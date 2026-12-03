@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?>
+<img src="https://readme-typing-svg.demolab.com?">
 <!-- HEADER -->
 <div align="center">
 
