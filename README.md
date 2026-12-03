@@ -1,8 +1,9 @@
+
 # Pramod Gurung
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineer;Full-Stack+Developer;React+%7C+TypeScript+%7C+.NET;Building+software+that+solves+real+problems](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=24\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Engineer;Full-Stack+Developer;React+%7C+TypeScript+%7C+.NET;Building+software+that+solves+real+problems)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineer;Full-Stack+Developer;React+%7C+TypeScript+%7C+.NET;Building+software+that+solves+real+problems" alt="Typing SVG" />
 
 **Software Engineer | Full-Stack Developer**
 
@@ -10,7 +11,7 @@ A Software Engineering graduate currently pursuing a **Master of Software Engine
 
 [Portfolio](https://pramodgrg.com.np/) · [GitHub](https://github.com/Pramodgrg)
 
-\</div>
+</div>
 
 ---
 
@@ -25,11 +26,11 @@ I enjoy building practical web and mobile applications, solving technical proble
 
 ## Tech Stack
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,cs,dotnet,python,php,flutter,dart,firebase,mysql,git,github,vscode&perline=8](https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,cs,dotnet,python,php,flutter,dart,firebase,mysql,git,github,vscode\&perline=8)" alt="Technology stack" />
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,cs,dotnet,python,php,flutter,dart,firebase,mysql,git,github,vscode&perline=8" alt="Technology stack" />
 
-\</div>
+</div>
 
 ## Featured Projects
 
@@ -59,38 +60,43 @@ A responsive portfolio showcasing my development work, technical skills, and pro
 
 ## GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Pramodgrg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Pramodgrg\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Pramodgrg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Pramodgrg&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Pramodgrg\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pramodgrg&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Pramodgrg&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Pramodgrg\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" />
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Pramodgrg&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-\</div>
+</div>
 
 ## Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Pramodgrg&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Pramodgrg\&theme=tokyo-night\&hide_border=true)" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pramodgrg&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
 
-\</div>
+</div>
 
 ## Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://pramodgrg.com.np/](https://pramodgrg.com.np/)">   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-36BCF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" /> \</a> \<a href="[https://github.com/Pramodgrg](https://github.com/Pramodgrg)">   \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \</a>
+<a href="https://pramodgrg.com.np/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://github.com/Pramodgrg">
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 *"Building, learning, and improving — one commit at a time."*
 
-\<img src="[https://komarev.com/ghpvc/?username=Pramodgrg&style=flat-square&color=36BCF7&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Pramodgrg\&style=flat-square\&color=36BCF7\&label=PROFILE+VIEWS)" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Pramodgrg&style=flat-square&color=36BCF7&label=PROFILE+VIEWS" alt="Profile views" />
 
-\</div>
+</div>
